@@ -1,1 +1,10 @@
-[Als ouder wil ik in een dagboek aantekeningen kunnen maken zodat ik niet vergeet wat er is gebeurd.](https://github.com/fdnd-agency/vini-mini/issues/13)
+<h3>Opdracht</h3>
+Voor deze sprint is het de bedoeling dat je binnen 3 weken een site oplevert die toegankelijk is voor iedereen en waarbij gebruik is gemaakt van progressive enhancement. Ik ben begonnen met een nieuwe user story voor Vini Mini. 
+<br>
+<br>
+<h4> Userstory</h4>
+1. Als ouder wil ik in een dagboek aantekeningen kunnen maken zodat ik niet vergeet wat er is gebeurd.
+2. Als ouder wil ik een checklist kunnen afvinken zodat ik weet welke supplementen ik al heb gegeven en welke ik nog moet doen.
+<br>
+<br>
+Vini Mini wilt graag een omgeving waarbij gebruikers notities kunnen maken voor zichzelf, zodat er niet vergeten wordt wat er is gebeurd. Ook zou het fijn zijn als er een checklist gemaakt kan worden, zodat je makkelijk de stappen kan afvinken. 
