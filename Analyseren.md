@@ -1,0 +1,1 @@
+[Als ouder wil ik in een dagboek aantekeningen kunnen maken zodat ik niet vergeet wat er is gebeurd.](https://github.com/fdnd-agency/vini-mini/issues/13)
