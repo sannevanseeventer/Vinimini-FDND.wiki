@@ -3,7 +3,7 @@ Voor deze sprint is het de bedoeling dat je binnen 3 weken een site oplevert die
 <br>
 <br>
 <h4> Userstory</h4>
-1. Als ouder wil ik in een dagboek aantekeningen kunnen maken zodat ik niet vergeet wat er is gebeurd.
+1. Als ouder wil ik in een dagboek aantekeningen kunnen maken zodat ik niet vergeet wat er is gebeurd. <br>
 2. Als ouder wil ik een checklist kunnen afvinken zodat ik weet welke supplementen ik al heb gegeven en welke ik nog moet doen.
 <br>
 <br>
