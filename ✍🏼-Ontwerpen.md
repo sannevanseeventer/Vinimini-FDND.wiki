@@ -1,14 +1,21 @@
 <h3> Ontwerpfase 1 </h3>
-In de eerste ontwerpfase heb ik een geprobeerd om te denken vanuit Progressive Enhancement. Ik ben begonnen met het schetsen van een omgeving om in te loggen. Daarna heb ik pagina's geschetst waarbij het menu altijd te gebruiken en zonder enige client-side JS zoals een hamburger menu. Ik vond het vrij lastig, omdat je al gauw een minder mooi design maakt daardoor. Ik heb geprobeerd om het er nog enigszins mooi eruit te laten zien. 
+In de eerste ontwerpfase heb ik geprobeerd om te denken vanuit Progressive Enhancement. Ik ben begonnen met het schetsen van een wireflow, om voor mijzelf duidelijkheid te krijgen in hoe de pagina's lopen. Daarna heb ik een inlogscherm geschetst en de pagina's waarbij het menu altijd te gebruiken en zonder enige client-side JS zoals een hamburger menu. Ik vond het vrij lastig, omdat je al gauw een minder mooi design maakt daardoor. Ik heb geprobeerd om het er nog enigszins mooi eruit te laten zien. 
 <br>
 <br>
 De onderstaande schetsen zijn hieruit gekomen: 
-
 <br>
+
+Simpele wireflow: 
+
+![SPATwater-35](https://user-images.githubusercontent.com/112857444/230166772-21af503c-46d0-45c1-b06e-8a856c07d9ac.jpg)
+
+
 Inloggen:
+
 ![SPATwater-27](https://user-images.githubusercontent.com/112857444/230164358-c19f58a4-a09a-4f22-a3b7-3de5398e8a4d.jpg)
 
 Home page en Persoonlijke omgeving waarbij het menu altijd te gebruiken is:
+
 ![SPATwater-34](https://user-images.githubusercontent.com/112857444/230164306-ad70212f-fe00-4cd7-9aa7-9baa2e35da54.jpg)
 
 
