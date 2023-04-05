@@ -5,12 +5,13 @@ In de eerste ontwerpfase heb ik geprobeerd om te denken vanuit Progressive Enhan
 De onderstaande schetsen zijn hieruit gekomen: 
 <br>
 
-Simpele wireflow: 
+<h4>Simpele wireflow</h4>
+De blauw gekleurde vlakjes zijn de pagina's en de flow waar ik mij deze sprint mee bezig heb gehouden.  
 
 ![SPATwater-35](https://user-images.githubusercontent.com/112857444/230166772-21af503c-46d0-45c1-b06e-8a856c07d9ac.jpg)
 
 
-Inloggen:
+<h4>Inlogpagina</h4>
 
 ![SPATwater-27](https://user-images.githubusercontent.com/112857444/230164358-c19f58a4-a09a-4f22-a3b7-3de5398e8a4d.jpg)
 
