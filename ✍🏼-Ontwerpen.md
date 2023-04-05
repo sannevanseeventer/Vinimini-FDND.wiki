@@ -15,14 +15,19 @@ De blauw gekleurde vlakjes zijn de pagina's en de flow waar ik mij deze sprint m
 
 ![SPATwater-27](https://user-images.githubusercontent.com/112857444/230164358-c19f58a4-a09a-4f22-a3b7-3de5398e8a4d.jpg)
 
-Home page en Persoonlijke omgeving waarbij het menu altijd te gebruiken is:
+onderstaande schets is de homepage en persoonlijke omgeving waarbij het menu altijd te gebruiken is.
 
 ![SPATwater-34](https://user-images.githubusercontent.com/112857444/230164306-ad70212f-fe00-4cd7-9aa7-9baa2e35da54.jpg)
 
 
 <br>
 
-<h4> Breakdown schets </h4>
+<h4> Breakdown schetsen </h4>
+
+![SPATwater-33 2](https://user-images.githubusercontent.com/112857444/230167772-9309b2c7-ef70-48d7-91ce-635778106308.jpg)
+
+![SPATwater-32](https://user-images.githubusercontent.com/112857444/230167776-8613e88b-14fc-40e0-b85c-0cd58163a327.jpg)
+
 
 
 
