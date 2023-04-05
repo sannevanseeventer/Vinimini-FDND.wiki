@@ -28,29 +28,29 @@ Onderstaande schets is de homepage en persoonlijke omgeving waarbij het menu alt
 
 ![SPATwater-32](https://user-images.githubusercontent.com/112857444/230167776-8613e88b-14fc-40e0-b85c-0cd58163a327.jpg)
 
-
-
-
-
-<br>
-
-Uiteindelijk is dit het design geworden waarmee ik ben begonnen met bouwen. Deze fase kun je vinden bij de pagina 'bouwen'. Ik ben nog niet helemaal tevreden over de pagina, omdat ik het toch een tikkeltje saai vind. In de volgende weken ga ik andere opties onderzoeken om de pagina iets mooier te maken. 
+Vanuit hier ben ik begonnen met bouwen met de core functionaliteit in de HTML, CSS en server side JS om het posten onder de knie te krijgen. Meer hierover kan je vinden bij de pagina 'bouwen'. 
 
 <h3> Ontwerpfase 2 </h3>
-Omdat het niet lukte om een detailpagina te maken vanuit de database vond ik de gemaakte pagina een beetje weinig in twee weken weken tijd. Ik heb daarom een snelle schets gemaakt van de homepage en heb deze uiteindelijk gebouwd. Op deze pagina kom je terecht als je naar de website van Vini Mini gaat. 
+In ontwerpfase 2 heb ik gekeken naar hoe ik progressive enhancement kon gebruiken om het design mooier te maken door middel van client-side JS en hoe ik dit vervolgens kan verwerken in het design. 
 <br>
 <br>
-De onderstaande schets is hieruit gekomen: 
+De onderstaande schetsen zijn hieruit gekomen: 
 <br>
 
-![SPATwater-23](https://user-images.githubusercontent.com/112857444/225737918-b4e4c68b-1c9e-49dd-8bc0-ad7cb2aa156c.jpg)
+![SPATwater-29](https://user-images.githubusercontent.com/112857444/230169858-c80e8101-618a-49ac-92f9-ebd08cb99e44.jpg)
 
-<h4> Wireflow </h4>
+![SPATwater-29 2](https://user-images.githubusercontent.com/112857444/230169864-7399c2e0-4c00-4d27-b6fa-4c5f9328fb1c.jpg)
+
+![koop-31](https://user-images.githubusercontent.com/112857444/230169870-b06e3b33-6669-423e-a0a8-741f68a6d2b3.jpg)
+
+
+<h4> Controlflow </h4>
 Hieronder een kleine minimale wireflow van de 3 schermen die ik tot nu toe heb. Ook heb ik wat opmerkingen erbij geschreven over dynamische en statische objecten in mijn ontwerp en welke delen in opsplits in partials. 
 
 <br>
 <br>
 
-![SPATwater-25 2](https://user-images.githubusercontent.com/112857444/225760172-5f9ba894-9a32-4c5c-b79c-63d2e8046df8.png)
+![SPATwater-30](https://user-images.githubusercontent.com/112857444/230169938-9c8866bf-bd09-4b9f-9fd6-13af28b66fdf.jpg)
+
 
 
