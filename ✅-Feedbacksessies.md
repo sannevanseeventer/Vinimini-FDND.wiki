@@ -3,3 +3,43 @@ Tijdens de eerste code & design review heb ik de website gepresenteerd aan 6 stu
 <br>
 
 ![MicrosoftTeams-image1e537bdee63132858fa83dcf4022f646c374ead0036c768b33266102f1e94a34](https://user-images.githubusercontent.com/112857444/230210774-969e905e-ddbf-4eb9-a88f-fcda28528b3d.png)
+
+Issue vanuit het vorige project die nogsteeds relevant is in mijn code:
+Ik heb met meerdere studenten gezeten en heb erg goede feedback ontvangen over mijn code. Diego had een issue ingeschoten die ik niet helemaal goed begreep. Ik ben daarom nog even met Diego gaan zitten om te begrijpen wat hij precies bedoelde en hoe ik dit dan de volgende keer kan aanpakken. Het was waardevolle feedback. 
+<br>
+<br>
+Zie onderstaand de issue waar dit over gaat:
+<br>
+<br>
+Classes als nav-list, nav-item, nav-link kunnen allemaal aangesproken door gerichte css.
+
+Inplaats van:
+
+```css
+.nav-link {
+color: var(--darkblue);
+font-weight: 400;
+font-family: 'Montserrat', sans-serif;
+}
+
+.nav-link:hover {
+color: var(--green);
+}
+```
+
+Maak ervan:
+
+```css
+.nav-menu>ul>li>a {
+color: var(--darkblue);
+font-weight: 400;
+font-family: 'Montserrat', sans-serif;
+}
+
+.nav-menu>ul>li>a:hover {
+color: var(--green);
+}
+```
+
+
+
