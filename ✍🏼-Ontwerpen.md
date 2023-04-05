@@ -37,9 +37,14 @@ In ontwerpfase 2 heb ik gekeken naar hoe ik progressive enhancement kon gebruike
 De onderstaande schetsen zijn hieruit gekomen: 
 <br>
 
-![SPATwater-29](https://user-images.githubusercontent.com/112857444/230169858-c80e8101-618a-49ac-92f9-ebd08cb99e44.jpg)
+Onderstaande schets is het menu van de homepage met en zonder werkende JS. 
 
-![SPATwater-29 2](https://user-images.githubusercontent.com/112857444/230169864-7399c2e0-4c00-4d27-b6fa-4c5f9328fb1c.jpg)
+![SPATwater-29](https://user-images.githubusercontent.com/112857444/230171731-459b1691-ae7c-40d4-b0e0-89ab043e7669.png)
+
+Onderstaande schets laat een interactie zien dat als je op de knop "nieuwe notitie" klikt er een formulier tevoorschijn komt.
+
+![SPATwater-29 2](https://user-images.githubusercontent.com/112857444/230171741-13399fcb-67b3-4784-a6ff-f16ed7908b11.png)
+
 
 Omdat ik er niet goed uitkwam hoe ik het menu zonder JS voor elkaar kon krijgen heeft Koop mij geholpen met het uitdenken van een idee waarmee het wel zou kunnen werken. Uiteindelijk heb ik dit niet toegepast, omdat het creëren van een icoon best wel ingewikkeld was en ik niet precies wist hoe dat moest. 
 
@@ -47,9 +52,8 @@ Omdat ik er niet goed uitkwam hoe ik het menu zonder JS voor elkaar kon krijgen 
 
 
 <h4> Controlflow </h4>
-Hieronder een kleine minimale wireflow van de 3 schermen die ik tot nu toe heb. Ook heb ik wat opmerkingen erbij geschreven over dynamische en statische objecten in mijn ontwerp en welke delen in opsplits in partials. 
+Hieronder een controlflow van de gemaakte oplossing voor Vini Mini.
 
-<br>
 <br>
 
 ![SPATwater-30](https://user-images.githubusercontent.com/112857444/230169938-9c8866bf-bd09-4b9f-9fd6-13af28b66fdf.jpg)
