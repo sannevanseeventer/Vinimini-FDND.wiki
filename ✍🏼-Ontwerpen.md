@@ -41,6 +41,8 @@ De onderstaande schetsen zijn hieruit gekomen:
 
 ![SPATwater-29 2](https://user-images.githubusercontent.com/112857444/230169864-7399c2e0-4c00-4d27-b6fa-4c5f9328fb1c.jpg)
 
+Omdat ik er niet goed uitkwam hoe ik het menu zonder JS voor elkaar kon krijgen heeft Koop mij geholpen met het uitdenken van een idee waarmee het wel zou kunnen werken. Uiteindelijk heb ik dit niet toegepast, omdat het creëren van een icoon best wel ingewikkeld was en ik niet precies wist hoe dat moest. 
+
 ![koop-31](https://user-images.githubusercontent.com/112857444/230169870-b06e3b33-6669-423e-a0a8-741f68a6d2b3.jpg)
 
 
