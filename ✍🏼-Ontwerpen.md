@@ -1,5 +1,5 @@
 <h3> Ontwerpfase 1 </h3>
-In de eerste ontwerpfase heb ik geprobeerd om te denken vanuit Progressive Enhancement. Ik ben begonnen met het schetsen van een wireflow, om voor mijzelf duidelijkheid te krijgen in hoe de pagina's lopen. Daarna heb ik een inlogscherm geschetst en de pagina's waarbij het menu altijd te gebruiken en zonder enige client-side JS zoals een hamburger menu. Ik vond het vrij lastig, omdat je al gauw een minder mooi design maakt daardoor. Ik heb geprobeerd om het er nog enigszins mooi eruit te laten zien. 
+In de eerste ontwerpfase heb ik geprobeerd om te denken vanuit Progressive Enhancement. Ik ben begonnen met het schetsen van een wireflow, om voor mijzelf duidelijkheid te krijgen in hoe de pagina's lopen. Daarna heb ik een inlogscherm geschetst en de pagina's waarbij het menu altijd te gebruiken is en zonder enige client-side JS zoals een hamburger menu. Ik vond het vrij lastig, omdat je al gauw een minder mooi design maakt daardoor. Ik heb geprobeerd om het er nog enigszins mooi eruit te laten zien. 
 <br>
 <br>
 De onderstaande schetsen zijn hieruit gekomen: 
