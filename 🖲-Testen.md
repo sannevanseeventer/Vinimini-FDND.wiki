@@ -16,7 +16,11 @@ Ik heb op 2 verschillende verouderde browsers de website getest. Internet Explor
 
 ![oudere pparaten](https://user-images.githubusercontent.com/112857444/230205931-0f73fb2f-835c-4781-b753-baeaab75aea1.png)
 
+<h3> User test </h3>
+Ik heb verschillende studenten mijn gemaakte website laten testen. De reacties op het design waren erg positief. Dankzij de usertest ben ik erachter gekomen dat zodra je klikt op 'nieuwe notitie' en het formulier wordt zichtbaar, kan je naar beneden scrollen en loopt de donkere kleur niet meer door. Het is mij nog niet gelukt om dit op te lossen. 
+
 <h3> Lighthouse test</h3>
 Uit de Lighthouse test komt wederom dat het contrast niet goed genoeg is van de groene kleur en de achtergrond. Tegen dit probleem ben ik in de vorige sprints waarbij ik werkte met Vini Mini ook aan gelopen. Ik ga met de opdrachtgever overleggen over de kleur groen en of deze wellicht een tikketje donkerder zou mogen voor de toegankelijkheid.
 
 <img width="583" alt="Schermafbeelding 2023-04-05 om 22 51 43" src="https://user-images.githubusercontent.com/112857444/230208825-726f46a5-cb68-46b9-8cbf-d58f48c39602.png">
+
