@@ -2,15 +2,15 @@
 
 **🚏Vind je weg door het proces**
 
-🔍 Analyseren
+🔍 [Analyseren](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%F0%9F%94%8D-Analyseren)
 
 ✍🏼 [Ontwerpen](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%E2%9C%8D%F0%9F%8F%BC-Ontwerpen)
 
-🛠 Bouwen
+🛠 [Bouwen]()
 
-📲 Integreren
+📲 [Integreren]()
 
-🖲 Testen
+🖲 [Testen]()
 
-✅ Feedbacksessies
+✅ [Feedbacksessies]()
 
