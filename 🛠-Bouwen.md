@@ -5,6 +5,7 @@ Omdat ik het opzetten van een nieuw project met Node.js en Express onder de knie
 Ik wilde eerst graag het posten onder de knie krijgen, omdat ik er in het begin echt niks van begreep. Ik kreeg elke keer errors en ik begreep gewoon niet wat ik fout deed. Uiteindelijk was het probleem dat ik de verplichte onderdelen niet juist had neergezet in server-side JS en was het belangrijk dat de tijd en datum er correct instond. Cathelijne heeft mij best vaak geholpen om errors uit elkaar te plukken en hierdoor zijn we er samen uitgekomen en werkt het posten.
 
 <br>
+<br>
 
 ```js
 // maakt posten van een notitie nodig naar de /notes pagina
@@ -33,7 +34,11 @@ app.post('/newnote', function (request, response) {
 <h4> Progressive Enhancement</h4>
 Toen het posten werkte heb ik mij gericht op de details van de pagina en het mooi maken naar mijn smaak. Toen dit gelukt was wilde ik mij focussen op de Progressive Enhancement. Ik kwam erachter dat dit eigenlijk best een uitdaging was en dat ik de volgorde toch niet heel handig had gevolgd. Ik plaatste een vraag op een Discord kanaal en ik kreeg van meerdere mensen antwoord over hoe ik dit het beste kon aanpakken. Ik kon beter eerst denken vanuit Progressive Enhancement en wanneer Javascript wel werkt het 'mooie' menu pas zichtbaar maken. Met deze info is het uiteindelijk gelukt om een werkend menu te tonen als JS is disabled.
 
+<br>
+
 Hieronder de oplossing voor het zichtbaar maken van een andere navbar als JS niet werkt. 
+
+<br>
 
 Dit verbergt de 'mooie' navbar:
 
