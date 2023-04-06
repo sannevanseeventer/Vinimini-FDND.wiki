@@ -37,9 +37,11 @@ Toen het posten werkte heb ik mij gericht op de details van de pagina en het moo
 <br>
 <br>
 
+<img width="445" alt="Schermafbeelding 2023-04-06 om 16 50 57" src="https://user-images.githubusercontent.com/112857444/230416795-370f7ef7-93fa-4ff5-b6e8-265b3bb302fe.png">
+
+
 Hieronder de oplossing voor het zichtbaar maken van een andere navbar als JS niet werkt. 
 
-<br>
 
 Dit verbergt de 'mooie' navbar:
 
