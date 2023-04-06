@@ -35,11 +35,13 @@ Toen het posten werkte heb ik mij gericht op de details van de pagina en het moo
 
 Hieronder de oplossing voor het zichtbaar maken van een andere navbar als JS niet werkt. 
 
+Dit verbergt de 'mooie' navbar:
 
 ```css
 .header{
 display: none;
 ```
+Dit laat de toegankelijke navbar zien wanneer JS het niet doet met de <noscript> tag. 
 
 ```js
 <!--========== NAV WHEN JS IS DISABLED ==========-->
@@ -80,6 +82,8 @@ display: none;
     </header>
 </noscript>
 ```
+
+Dit laat de 'mooie' navbar zien wanneer er wel JS is:
 
 ```js
  /* ======= JS DISABLED ======= */
