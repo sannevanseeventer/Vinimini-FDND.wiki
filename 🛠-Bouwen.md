@@ -8,7 +8,7 @@ Ik wilde eerst graag het posten onder de knie krijgen, omdat ik er in het begin 
 <br>
 
 ```js
-// maakt posten van een notitie nodig naar de /notes pagina
+// maakt posten van een notitie mogelijk naar de /notes pagina
 app.post('/newnote', function (request, response) {
   const baseurl = "https://api.vinimini.fdnd.nl/api/v1/"
   const url = `${baseurl}`
