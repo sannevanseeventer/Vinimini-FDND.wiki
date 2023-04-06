@@ -8,7 +8,7 @@ Tijdens de eerste code & design review heb ik de website gepresenteerd aan 6 stu
 
 <h3> Samenwerken en helpen </h3>
 Vandaag heb ik samen met Danique en Tim beste een lange tijd gezeten om elkaar te helpen met code.  We hadden alle drie problemen met de code en allerlei errors. We zijn om de beurt elkaars problemen langs gegaan en hebben gekeken wat er gedaan kon worden.
-
+<br>
 Mijn probleem was dat mijn post niet wilde lukken en Tim heeft mij hierbij geholpen. Danique haar Javascript was niet goed gekoppeld en hierdoor lukte het niet om data te laden. Tim wilde graag data laden zonder dat de pagina refresht. We hebben samen naar verschillende oplossingen gezocht, maar jammer genoeg was dat probleem te complex voor mij om te kunnen helpen. 
 
 ![228526147-19ea8803-eb2a-45e6-a714-abaae38e0144](https://user-images.githubusercontent.com/112857444/230438199-8af116ed-addc-4b63-b493-36185ec8b477.jpeg)
