@@ -4,6 +4,8 @@ Omdat ik het opzetten van een nieuw project met Node.js en Express onder de knie
 <h4> Post </h4>
 Ik wilde eerst graag het posten onder de knie krijgen, omdat ik er in het begin echt niks van begreep. Ik kreeg elke keer errors en ik begreep gewoon niet wat ik fout deed. Uiteindelijk was het probleem dat ik de verplichte onderdelen niet juist had neergezet in server-side JS en was het belangrijk dat de tijd en datum er correct instond. Cathelijne heeft mij best vaak geholpen om errors uit elkaar te plukken en hierdoor zijn we er samen uitgekomen en werkt het posten.
 
+<br>
+
 ```js
 // maakt posten van een notitie nodig naar de /notes pagina
 app.post('/newnote', function (request, response) {
