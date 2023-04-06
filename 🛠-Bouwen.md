@@ -46,7 +46,7 @@ Dit verbergt de 'mooie' navbar:
 .header{
 display: none;
 ```
-Dit laat de toegankelijke navbar zien wanneer JS het niet doet met de <noscript> tag. 
+Dit laat de toegankelijke navbar zien wanneer JS het niet doet:
 
 ```js
 <!--========== NAV WHEN JS IS DISABLED ==========-->
