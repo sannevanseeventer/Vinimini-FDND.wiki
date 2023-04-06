@@ -8,7 +8,7 @@
 
 🛠 [Bouwen](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%F0%9F%9B%A0-Bouwen)
 
-📲 [Integreren]()
+📲 [Integreren](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%F0%9F%93%B2-Integreren)
 
 🖲 [Testen]()
 
