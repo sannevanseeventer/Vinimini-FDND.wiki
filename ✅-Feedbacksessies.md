@@ -6,6 +6,15 @@ Tijdens de eerste code & design review heb ik de website gepresenteerd aan 6 stu
 
 ![MicrosoftTeams-image1e537bdee63132858fa83dcf4022f646c374ead0036c768b33266102f1e94a34](https://user-images.githubusercontent.com/112857444/230210774-969e905e-ddbf-4eb9-a88f-fcda28528b3d.png)
 
+<h3> Samenwerken en helpen </h3>
+Vandaag heb ik samen met Danique en Tim beste een lange tijd gezeten om elkaar te helpen met code.  We hadden alle drie problemen met de code en allerlei errors. We zijn om de beurt elkaars problemen langs gegaan en hebben gekeken wat er gedaan kon worden.
+
+Mijn probleem was dat mijn post niet wilde lukken en Tim heeft mij hierbij geholpen. Danique haar Javascript was niet goed gekoppeld en hierdoor lukte het niet om data te laden. Tim wilde graag data laden zonder dat de pagina refresht. We hebben samen naar verschillende oplossingen gezocht, maar jammer genoeg was dat probleem te complex voor mij om te kunnen helpen. 
+
+![228526147-19ea8803-eb2a-45e6-a714-abaae38e0144](https://user-images.githubusercontent.com/112857444/230438199-8af116ed-addc-4b63-b493-36185ec8b477.jpeg)
+
+<br>
+ 
 Issue vanuit het vorige project die nog steeds relevant is in mijn code:<br>
 Ik heb met meerdere studenten gezeten en heb erg goede feedback ontvangen over mijn code. Diego had een issue ingeschoten die ik niet helemaal goed begreep. Ik ben daarom nog even met Diego gaan zitten om te begrijpen wat hij precies bedoelde en hoe ik dit dan de volgende keer kan aanpakken. Het was waardevolle feedback. 
 <br>
