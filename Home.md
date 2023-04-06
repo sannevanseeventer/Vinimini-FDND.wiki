@@ -6,7 +6,7 @@
 
 ✍🏼 [Ontwerpen](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%E2%9C%8D%F0%9F%8F%BC-Ontwerpen)
 
-🛠 [Bouwen]()
+🛠 [Bouwen](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%F0%9F%9B%A0-Bouwen)
 
 📲 [Integreren]()
 
