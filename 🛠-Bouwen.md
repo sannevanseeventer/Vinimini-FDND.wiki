@@ -35,6 +35,7 @@ app.post('/newnote', function (request, response) {
 Toen het posten werkte heb ik mij gericht op de details van de pagina en het mooi maken naar mijn smaak. Toen dit gelukt was wilde ik mij focussen op de Progressive Enhancement. Ik kwam erachter dat dit eigenlijk best een uitdaging was en dat ik de volgorde toch niet heel handig had gevolgd. Ik plaatste een vraag op een Discord kanaal en ik kreeg van meerdere mensen antwoord over hoe ik dit het beste kon aanpakken. Ik kon beter eerst denken vanuit Progressive Enhancement en wanneer Javascript wel werkt het 'mooie' menu pas zichtbaar maken. Met deze info is het uiteindelijk gelukt om een werkend menu te tonen als JS is disabled.
 
 <br>
+<br>
 
 Hieronder de oplossing voor het zichtbaar maken van een andere navbar als JS niet werkt. 
 
