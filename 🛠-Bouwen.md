@@ -2,7 +2,7 @@
 Omdat ik het opzetten van een nieuw project met Node.js en Express onder de knie wilde krijgen heb ik het project the-web-is-for-everyone geforked en geprobeerd om uit mijn hoofd de omgeving en localhost in te richten. Dit is gelukt en dit principe begrijp ik gelukkig nu. Ik heb code van het vorige project gekopieerd, omdat ik hierin verder ben gegaan.
 
 <h4> Post </h4>
-Ik wilde eerst graag het posten onder de knie krijgen, omdat ik er in het begin echt niks van begreep. Ik kreeg elke keer errors en ik begreep gewoon niet wat ik fout deed. Uiteindelijk was het probleem dat ik de verplichte onderdelen niet juist had neergezet in server-side JS en was het belangrijk dat de tijd en datum er correct instond. Cathelijne heeft mij best vaak geholpen om errors uit elkaar te plukken en hierdoor zijn we er samen uitgekomen en werkt het posten.
+Ik wilde eerst graag het posten onder de knie krijgen, omdat ik er in het begin echt niks van begreep. Ik kreeg elke keer errors en ik begreep gewoon niet wat ik fout deed. Uiteindelijk was het probleem dat ik de verplichte onderdelen niet juist had neergezet in server-side JS en was het belangrijk dat de tijd en datum er correct instond. Cathelijne en Krijn hebben mij best vaak geholpen om errors uit elkaar te plukken en hierdoor zijn we er samen uitgekomen.
 
 <br>
 <br>
