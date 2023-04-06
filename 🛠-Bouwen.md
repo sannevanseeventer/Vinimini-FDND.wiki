@@ -59,24 +59,12 @@ Dit laat de toegankelijke navbar zien wanneer JS het niet doet:
 
             <nav class="nav-no-js">
                 <ul class="nav3">
-                    <li>
-                        <a href="/producten" class="nav-link3">Account</a>
-                    </li>
-                    <li>
-                        <a href="/producten" class="nav-link3">Berichten</a>
-                    </li>
-                    <li>
-                        <a href="/producten" class="nav-link3">To do list</a>
-                    </li>
-                    <li>
-                        <a href="/producten" class="nav-link3">Kalender</a>
-                    </li>
-                    <li>
-                        <a href="/notes" class="nav-link3">Notities</a>
-                    </li>
-                    <li>
-                        <a href="/producten" class="nav-link3">Uitloggen</a>
-                    </li>
+                    <li><a href="/account" class="nav-link3">Account</a></li>
+                    <li><a href="/messages" class="nav-link3">Berichten</a></li>
+                    <li><a href="/todo" class="nav-link3">To do list</a></li>
+                    <li><a href="/calendar" class="nav-link3">Kalender</a></li>
+                    <li><a href="/notes" class="nav-link3">Notities</a></li>
+                    <li><a href="/" class="nav-link3">Uitloggen</a></li>
                 </ul>
             </nav>
 
