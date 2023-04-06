@@ -10,7 +10,7 @@
 
 📲 [Integreren](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%F0%9F%93%B2-Integreren)
 
-🖲 [Testen]()
+🖲 [Testen](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%F0%9F%96%B2-Testen)
 
 ✅ [Feedbacksessies]()
 
