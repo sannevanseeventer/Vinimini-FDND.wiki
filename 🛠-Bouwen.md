@@ -1,89 +1,109 @@
 <h3> Bouwfase 1 </h3>
-Ik was iets te snel begonnen met bouwen en had een eigen map aangemaakt op mijn laptop om eerst zelf even te oefenen met het installeren van Node en Express. Omdat ik niet meer goed wist hoe dit nou moest kreeg ik het in de eerste instantie niet voor elkaar om het mapje node_modules te installeren. Uiteindelijk kregen wij woensdag hier een duidelijke uitleg over en is het uiteindelijk gelukt om het te installeren. Ik was gewoon iets te snel begonnen. Hierdoor had ik wel al de basis van de navigatiebalk gemaakt met CSS en JS en dit scheelde mij later werk.
+Omdat ik het opzetten van een nieuw project met Node.js en Express onder de knie wilde krijgen heb ik het project the-web-is-for-everyone geforked en geprobeerd om uit mijn hoofd de omgeving en localhost in te richten. Dit is gelukt en dit principe begrijp ik gelukkig nu. Ik heb code van het vorige project gekopieerd, omdat ik hierin verder ben gegaan.
 
-Ik heb uiteindelijk server-side-rendering geforkt en in deze nieuwe map npm init en npm install uitgevoerd. Het is gelukt om met het voorbeeld de database van Vini Mini te linken in index.js.
-
-<h4> Code JS van de navigatie (client-side):</h4>
+<h4> Post </h4>
+Ik wilde eerst graag het posten onder de knie krijgen, omdat ik er in het begin echt niks van begreep. Ik kreeg elke keer errors en ik begreep gewoon niet wat ik fout deed. Uiteindelijk was het probleem dat ik de verplichte onderdelen niet juist had neergezet in server-side JS en was het belangrijk dat de tijd en datum er correct instond. Cathelijne heeft mij best vaak geholpen om errors uit elkaar te plukken en hierdoor zijn we er samen uitgekomen en werkt het posten.
 
 ```js
+// maakt posten van een notitie nodig naar de /notes pagina
+app.post('/newnote', function (request, response) {
+  const baseurl = "https://api.vinimini.fdnd.nl/api/v1/"
+  const url = `${baseurl}`
+  request.body.afgerond = false
+  request.body.persoonId = 'clemozv3c3eod0bunahh71sx7'
+  request.body.datum = request.body.datum + ':00Z';
+  request.body.herinnering = ['2023-01-01T01:01:00Z'];
+  console.log(request.body)
+  postJson(url + '/notities', request.body).then((data) => {
+    console.log(JSON.stringify(data))
+    let newNotitie = { ... request.body }
 
-/*===== MENU SHOW =====*/
-if(navToggle){
-    navToggle.addEventListener('click', () =>{
-        navMenu.classList.add('show-menu')
-    })
-}
+    if (data.success) {
+      response.redirect('/notes') 
 
-/*===== MENU HIDE =====*/
-if(navClose){
-    navClose.addEventListener('click', () =>{
-        navMenu.classList.remove('show-menu')
-    })
-}
+    } else {
+      console.log("Post error")
+    }
+  })
+})
 ```
 
-<br>
+<h4> Progressive Enhancement</h4>
+Toen het posten werkte heb ik mij gericht op de details van de pagina en het mooi maken naar mijn smaak. Toen dit gelukt was wilde ik mij focussen op de Progressive Enhancement. Ik kwam erachter dat dit eigenlijk best een uitdaging was en dat ik de volgorde toch niet heel handig had gevolgd. Ik plaatste een vraag op een Discord kanaal en ik kreeg van meerdere mensen antwoord over hoe ik dit het beste kon aanpakken. Ik kon beter eerst denken vanuit Progressive Enhancement en wanneer Javascript wel werkt het 'mooie' menu pas zichtbaar maken. Met deze info is het uiteindelijk gelukt om een werkend menu te tonen als JS is disabled.
 
-<h4> Code productpagina</h4>
+Hieronder de oplossing voor het zichtbaar maken van een andere navbar als JS niet werkt. 
 
-Ik kreeg steeds een error in de terminal waardoor de plaatjes niet zichtbaar werden in mijn design. Ik begreep hier niks van en had echt alles al geprobeerd. Uiteindelijk hebben studenten uit het tweede leerjaar mij hierbij kunnen helpen, ondanks dat dit voor hun ook een hersenkraker bleek. Omdat de in de database bij sommige producten geen URL naar een plaatje was ingevoerd, kreeg ik bij alle plaatje een null melding door.
-Door onderstaande code is dit nu uiteindelijk opgelost: 
 
-```html
-                    <!-- dit zorgt ervoor dat je plaatjes uit de database krijgt, ook als er geen plaatje is ingevoerd -->
-                        <% if(product.plaatjes.length) { %>
-                            <a href="/detail/?detailSlug=<%= product.slug %>"><img src="<%= product.plaatjes[0].url %>"
-                                    alt="plaatje" class="plaat" /></a>
-                            <!-- Als er bij een product geen url naar een plaatje is, laat dan deze placeholder image zien-->
-                            <% }else{ %>
-                                <img src="/img/placeholder.png" alt="Placeholder pinda" class="plaat" />
-                                <% } %>
-
-                                    <div class="product-data">
-                                        <h3 class="product-name">
-                                            <!-- laat de product titel zien op de pagina-->
-                                            <%= product.titel %>
-                                        </h3>
-                                        <span class="product-price">
-                                            <!-- laat de prijs zien op de pagina-->
-                                            € <%= product.prijs %>
-                                        </span>
-                                    </div>
+```css
+.header{
+display: none;
 ```
 
-<br>
+```js
+<!--========== NAV WHEN JS IS DISABLED ==========-->
+<noscript>
+    <header class="header2" id="header2">
+        <div class="header-no-js">
 
-<h4> Error Detailpagina </h4>
-Het is mij uiteindelijk niet gelukt om te linken naar een bepaald product. Bij navragen bleek dit waarschijnlijk een probleem te zijn in de database, omdat deze niet bestond. Er was een ingewikkelde manier om het alsnog voor elkaar te krijgen, maar dit is mij helaas niet gelukt. Onderstaand de error die nog opgelost moet worden in de volgende print:
-<br>
-<br>
+            <a href="/" class="nav-logo"><img class="logo3" src="/img/logo.png" alt="logo"></a>
 
-<img width="1023" alt="Schermafbeelding 2023-03-16 om 21 37 56" src="https://user-images.githubusercontent.com/112857444/225747523-f3e7bf0c-7053-4ef5-9cf1-e9dd328aa0d8.png">
+            <nav class="nav-no-js">
+                <ul class="nav3">
+                    <li>
+                        <a href="/producten" class="nav-link3">Account</a>
+                    </li>
+                    <li>
+                        <a href="/producten" class="nav-link3">Berichten</a>
+                    </li>
+                    <li>
+                        <a href="/producten" class="nav-link3">To do list</a>
+                    </li>
+                    <li>
+                        <a href="/producten" class="nav-link3">Kalender</a>
+                    </li>
+                    <li>
+                        <a href="/notes" class="nav-link3">Notities</a>
+                    </li>
+                    <li>
+                        <a href="/producten" class="nav-link3">Uitloggen</a>
+                    </li>
+                </ul>
+            </nav>
 
+            <div class="user-data">
+                <img src="/img/pepijn.png" alt="" class="header__img">
+            </div>
 
-<br>
+        </div>
+    </header>
+</noscript>
+```
+
+```js
+ /* ======= JS DISABLED ======= */
+ document.getElementById("header").style.display = "block"
+```
 
 <h4> Comments Node.js (server-side)</h4>
 
 ```js
 
-// Overzichtspagina
-app.get('/producten', (request, response) => {
-    let orderBy = request.query.orderBy || 'titel' // sorteren op titel
-    let productenUrl = url + '/producten' + '?orderBy=' + orderBy + '&direction=ASC' // 'mij-eerste-ei' als eerste tonen ipv 'pinda-presentje'
-    
-    fetchJson(productenUrl).then((data) => {
-      response.render('producten', data)
-    })
+// linkt de pagina 'to do' en haalt informatie op
+app.get('/todo', (request, response) => {
+  response.render('todo')
+})
+
+// linkt de pagina 'notes' en haalt informatie op
+app.get('/notes', (request, response) => {
+  let orderBy = request.query.orderBy || 'titel' // sorteren op titel
+  const baseUrl = "https://api.vinimini.fdnd.nl/api/v1/"
+  const pepijnId = "notities?id=clemozv3c3eod0bunahh71sx7"
+  const url = `${baseUrl}${pepijnId}`
+
+  fetchJson(url).then((data) => {
+    response.render('notes', data)
   })
 
-  // Detail pagina -> nog niet gelukt om te laten zien
-app.get('/detail', (request, response) => {
-  let slug = request.query.detailSlug || 'titel'
-  let detailUrl = url + '/producten/' + slug
-  fetchJson(detailUrl).then((data) => {
-    // console.log(data)
-    response.render('detail', data)
-  })
 })
+
 ```
