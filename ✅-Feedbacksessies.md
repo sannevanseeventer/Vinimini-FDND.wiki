@@ -43,5 +43,8 @@ color: var(--green);
 }
 ```
 
+<h3> Feedbacksessie 2 </h3>
+
+![MicrosoftTeams-image](https://user-images.githubusercontent.com/112857444/230429277-c60ccb2b-9bce-42c4-99ee-d08db1502b71.png)
 
 
