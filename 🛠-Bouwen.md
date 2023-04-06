@@ -82,7 +82,7 @@ Dit laat de 'mooie' navbar zien wanneer er wel JS is:
  document.getElementById("header").style.display = "block"
 ```
 
-
+<h4> Toegankelijke navigatiebar: </h4>
 ![PE_pers](https://user-images.githubusercontent.com/112857444/230432482-e3fe7b40-5489-4eb4-aae1-ce8cabbd4e57.png)
 
 
