@@ -1,4 +1,4 @@
-# Welkom bij de wiki van The Web Is For Everyone!
+### Welkom bij de wiki van The Web Is For Everyone!
 
 **🚏Vind je weg door het proces**
 
@@ -12,5 +12,5 @@
 
 🖲 [Testen](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%F0%9F%96%B2-Testen)
 
-✅ [Feedbacksessies]()
+✅ [Feedbacksessies](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/wiki/%E2%9C%85-Feedbacksessies)
 
