@@ -87,7 +87,11 @@ Dit laat de 'mooie' navbar zien wanneer er wel JS is:
 ![PE_pers](https://user-images.githubusercontent.com/112857444/230432482-e3fe7b40-5489-4eb4-aae1-ce8cabbd4e57.png)
 
 <h4> Kennis delen </h4>
-Het gebruik van de tag ```js <noscript>``` had ik zelf gevonden op internet en hierdoor is het uiteindelijk mede gelukt om een andere navigatiebar te tonen. Stefan kwam later naar mij toe, omdat hij in Discord zag dat ik ermee bezig was geweest. Hij was op hetzelfde punt belandt en was ook bezig met Progressive Enhancement. Ik heb hem toen ook de ```js <noscript>``` als tip gegeven en hij ging kijken of dat misschien ook voor zijn toepassing een oplossing kon zijn.  
+Het gebruik van de tag ```js
+<!--========== NAV WHEN JS IS DISABLED ==========-->
+<noscript>
+```
+had ik zelf gevonden op internet en hierdoor is het uiteindelijk mede gelukt om een andere navigatiebar te tonen. Stefan kwam later naar mij toe, omdat hij in Discord zag dat ik ermee bezig was geweest. Hij was op hetzelfde punt belandt en was ook bezig met Progressive Enhancement. Ik heb hem toen ook de als tip gegeven en hij ging kijken of dat misschien ook voor zijn toepassing een oplossing kon zijn.  
 
 <h4> Comments Node.js (server-side)</h4>
 
