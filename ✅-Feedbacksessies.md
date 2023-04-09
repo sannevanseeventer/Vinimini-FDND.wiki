@@ -1,5 +1,5 @@
 <h3> Feedbacksessie 1 </h3>
-Tijdens de eerste code & design review heb ik de website gepresenteerd aan 6 studenten en 1 docent. Ik heb mijn gemaakte keuzes voor de website toegelicht. Helaas was het mij toen nog niet gelukt om het posten van een notitie voor elkaar te krijgen. Ik was hier erg onzeker over en wilde eigenlijk niet naar school komen. Uiteindelijk ben ik toch gegaan en werd er meerdere malen benadrukt dat het helemaal niet erg was dat ik het nog niet goed begreep en dat het echt wel een tijdje mag duren voordat je het echt goed zal begrijpen. 
+Tijdens de eerste code & design review heb ik de website gepresenteerd aan 6 studenten en 1 docent. Ik heb mijn gemaakte keuzes voor de website toegelicht. Helaas was het mij toen nog niet gelukt om het posten van een notitie voor elkaar te krijgen. Ik was hier erg onzeker over en wilde eigenlijk niet naar school komen.  Uiteindelijk ben ik toch gegaan, heb ik uitgelegd in mijn presentatie dat het mij nog niet was gelukt en werd er meerdere malen benadrukt dat het helemaal niet erg was dat ik het nog niet goed begreep. Dankzij de presentaties van anderen heb ik ook kunnen zien dat ik niet de enige ben die het nog niet helemaal onder de knie heeft en dit stelde gerust. 
 
 <br>
 <br>
