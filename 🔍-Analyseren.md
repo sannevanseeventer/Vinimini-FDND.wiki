@@ -12,10 +12,6 @@ Vini Mini wilt graag een omgeving waarbij gebruikers notities kunnen maken voor 
 <h3>Definition of done</h3>
 Deze opdracht is done als:
 
- Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
- Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)
- Je website is online gepubliceerd
- Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
- Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
- Je hebt comments in je Node-code waarmee de server-side code is uitgelegd
- Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
+<br>
+
+<img width="1066" alt="Schermafbeelding 2023-04-09 om 13 20 14" src="https://user-images.githubusercontent.com/112857444/230769538-09f46885-1493-40ff-afd8-d366cd557ac3.png">
