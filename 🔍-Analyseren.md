@@ -10,7 +10,6 @@ Voor deze sprint is het de bedoeling dat je binnen 3 weken een site oplevert die
 Vini Mini wilt graag een omgeving waarbij gebruikers notities kunnen maken voor zichzelf, zodat er niet vergeten wordt wat er is gebeurd. Ook zou het fijn zijn als er een checklist gemaakt kan worden, zodat je makkelijk de stappen kan afvinken. 
 
 <h3>Definition of done</h3>
-Deze opdracht is done als:
 
 <br>
 
