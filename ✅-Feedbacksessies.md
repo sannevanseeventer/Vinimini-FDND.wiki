@@ -54,6 +54,17 @@ color: var(--green);
 
 <h3> Feedbacksessie 2 </h3>
 
+Tijdens de laatste week van de sprint heb ik in een teams meeting mijn werk gepresenteerd aan de opdrachtgever van Vini Mini. Ik heb mijn keuzes voor design, kleuren en waarom ik heb gekozen voor de persoonlijke omgeving uitgelegd en heb nuttige feedback ontvangen. Ik heb de aantekeningen opgeschreven en issues bij mezelf ingeschoten.
+
 ![MicrosoftTeams-image](https://user-images.githubusercontent.com/112857444/230429277-c60ccb2b-9bce-42c4-99ee-d08db1502b71.png)
+
+<br>
+
+Aantekeningen met feedback van de opdrachtgever:
+
+<br>
+
+![SPATwater-37](https://user-images.githubusercontent.com/112857444/230768169-b001be89-832f-40fe-9392-83711601b2b4.png)
+
 
 
