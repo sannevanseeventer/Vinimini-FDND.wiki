@@ -88,8 +88,7 @@ Dit laat de 'mooie' navbar zien wanneer er wel JS is:
 
 <h4> Kennis delen </h4>
 Het gebruik van de tag ```js
-<!--========== NAV WHEN JS IS DISABLED ==========-->
-<noscript>
+<noscript></noscript>
 ```
 had ik zelf gevonden op internet en hierdoor is het uiteindelijk mede gelukt om een andere navigatiebar te tonen. Stefan kwam later naar mij toe, omdat hij in Discord zag dat ik ermee bezig was geweest. Hij was op hetzelfde punt belandt en was ook bezig met Progressive Enhancement. Ik heb hem toen ook de als tip gegeven en hij ging kijken of dat misschien ook voor zijn toepassing een oplossing kon zijn.  
 
