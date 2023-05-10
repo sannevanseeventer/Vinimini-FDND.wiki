@@ -4,7 +4,6 @@ UltiTV wil graag een redesign voor hun commentators dashboard om tijdens wedstri
 <h4> Userstory</h4>
 
 1. As a commentator I want to be able to see the basic details about a single game I will be commentating on, so that I can prepare in advance <br>
-<br>
 2. As a commentator I want to be able to see information about a player, so I can enrich my commentary during the live stream.
 
 <h3>Definition of done</h3>
