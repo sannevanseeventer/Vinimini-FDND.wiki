@@ -1,3 +1,3 @@
 Het integreren van het project heb ik gaande weg bijgehouden door bij veranderingen steeds te pushen naar Github. Dit vergeet ik af en toe als ik erg geconcentreerd bezig ben. Ik heb het project online gezet met Cyclic.sh en heb een werkende automatisch gegenereerde url gekregen. Omdat we al 3 projecten op Cyclic hadden staan, kon ik geen nieuwe toevoegen. Ik heb daarom het vorige project eraf gehaald, omdat ik toch verder ben gegaan in dezelfde code. Het online zetten verliep soepel.
 
-🌐 Klik [hier](https://repulsive-undershirt-duck.cyclic.app/) om het dashboard te bekijken.
+🌐 Klik [hier](https://weak-lime-fish-cap.cyclic.app/) om de site van Vini Mini te bekijken.
